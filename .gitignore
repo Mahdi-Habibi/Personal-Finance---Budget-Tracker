@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environments
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Builds / outputs
+backend/dist/
+frontend/dist/
+.vercel/
+
+# Prisma SQLite local db
+backend/prisma/*.db
+backend/prisma/*.db-journal
+
+# Misc
+.DS_Store
